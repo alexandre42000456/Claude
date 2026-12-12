@@ -131,9 +131,9 @@ export function library(root, dec) {
   mount(root, pageHead("Les arrêts"),
     h("div", { class: "filters" },
       h("input", { type: "search", placeholder: "Nom, année, mot de la portée…", "aria-label": "Rechercher une décision", value: filter.q, oninput: (e) => { filter.q = e.target.value; draw(); } }),
-      select("Toutes les juridictions", "j", Object.entries(JURIDICTIONS)),
-      select("Tous les niveaux", "st", STATES.map((s, i) => [i, s])),
-      select("Toutes les époques", "dec", Array.from({ length: 16 }, (_, i) => 1870 + i * 10).filter((y) => eligible().some((d) => d.y >= y && d.y < y + 10)).map((y) => [y, `Années ${y}`]))),
+      select("Juridiction", "j", Object.entries(JURIDICTIONS)),
+      select("Niveau", "st", STATES.map((s, i) => [i, s])),
+      select("Décennie", "dec", Array.from({ length: 16 }, (_, i) => 1870 + i * 10).filter((y) => eligible().some((d) => d.y >= y && d.y < y + 10)).map((y) => [y, `Années ${y}`]))),
     count, h("p", { class: "key" }, "Les trois carrés : nom, année, portée."), legend(), list);
   draw();
 }
