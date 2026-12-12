@@ -227,14 +227,19 @@ export function settings(root) {
     } catch { say("Ce code n'est pas valide. Copie-le en entier depuis l'autre appareil, puis recommence."); }
   };
   const hour = h("select", { "aria-label": "Heure du rappel" }, [7, 8, 12, 13, 17, 18, 19, 20, 21, 22].map((x) => h("option", { value: x, selected: x === 19 }, `${x} h`)));
-  const reminder = h("a", { class: "btn", href: "rappels/19h.ics", target: "_blank", rel: "noopener" }, "Ajouter au calendrier");
-  hour.addEventListener("change", () => reminder.setAttribute("href", `rappels/${hour.value}h.ics`));
+  // Sur iPhone, l'app installée n'ouvre pas un .ics (page blanche) : webcal:// passe directement la main à Calendrier.
+  const onPhone = /iPhone|iPad/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  const reminderUrl = () => { const u = new URL(`rappels/${hour.value}h.ics`, location.href).href; return onPhone ? u.replace(/^https?:/, "webcal:") : u; };
+  const reminder = h("a", { class: "btn", download: onPhone ? null : "cent-arrets.ics" }, "Ajouter au calendrier");
+  const aim = () => reminder.setAttribute("href", reminderUrl());
+  hour.addEventListener("change", aim);
+  aim();
   let armed = false;
 
   mount(root, pageHead("Réglages"),
     h("section", {}, h("h2", {}, "Concours"), h("p", { class: "sub" }, "« Officier » retire les 11 décisions utiles surtout en dissertation de commissaire."), trackPicker()),
     h("section", {}, h("h2", {}, "Rythme"), h("p", { class: "sub" }, "Léger : 2 nouvelles décisions par jour. Régulier : 3. Soutenu : 5."), pacePicker()),
-    h("section", {}, h("h2", {}, "Rappel quotidien"), h("p", { class: "sub" }, "Crée un événement de dix minutes, chaque jour, dans ton app Calendrier. S'il est dans iCloud, il sonne sur le Mac et sur l'iPhone."),
+    h("section", {}, h("h2", {}, "Rappel quotidien"), h("p", { class: "sub" }, "Dix minutes par jour, à l'heure de ton choix, dans ton app Calendrier. ", onPhone ? "Touche « S'abonner » puis « Ajouter »." : "Ouvre le fichier téléchargé pour créer l'événement."),
       h("div", { class: "inline" }, hour, reminder)),
     h("section", {}, h("h2", {}, "Passer du Mac à l'iPhone"),
       h("p", { class: "sub" }, "Ta progression reste sur chaque appareil. Copie le code ici, colle-le là-bas : avec le presse-papiers universel d'Apple, il suit tout seul. Les deux progressions fusionnent, rien n'est écrasé."),

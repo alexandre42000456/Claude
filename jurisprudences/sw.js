@@ -1,6 +1,6 @@
 // Chaque version est téléchargée en entier, puis remplace la précédente d'un seul coup :
 // les fichiers de deux versions ne se mélangent jamais. Changer VERSION à chaque mise en ligne.
-const VERSION = "2";
+const VERSION = "3";
 const CACHE = `cent-arrets-${VERSION}`;
 const FILES = ["./", "style.css", "manifest.webmanifest", "js/main.js", "js/ui.js", "js/views.js", "js/session.js", "js/games.js", "js/runner.js",
   "js/store.js", "js/srs.js", "js/quiz.js", "data/index.js", "data/decisions-1.js", "data/decisions-2.js", "data/fils.js", "data/cas.js",
