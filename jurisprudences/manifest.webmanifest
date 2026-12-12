@@ -1,0 +1,16 @@
+{
+  "name": "Cent arrêts",
+  "short_name": "Cent arrêts",
+  "description": "Retenir le nom, l'année et la portée de 100 décisions de droit public.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EEF1F7",
+  "theme_color": "#EEF1F7",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,155 @@
+// Fils rouges : chaque fil raconte une évolution. Chaque étape = [id, phrase qui fait avancer l'histoire].
+export const FILS = [
+{id:"qui-juge",n:"Qui juge l'administration ?",r:"D'un juge spécial sans territoire garanti à un juge protégé par la Constitution.",e:[
+ ["blanco","L'administration a son juge et ses propres règles."],
+ ["cadot","Ce juge s'ouvre à tous : plus besoin de passer par le ministre."],
+ ["eloka","Première frontière : quand l'administration fait du commerce, c'est l'autre juge."],
+ ["validation","Son indépendance devient constitutionnelle."],
+ ["concurrence","Sa compétence aussi, au moins pour l'essentiel."],
+ ["bergoend","L'exception qui lui échappait, la voie de fait, se réduit."]]},
+{id:"attaquer",n:"Quels actes peut-on attaquer ?",r:"Les zones sans juge rétrécissent, les unes après les autres.",e:[
+ ["napoleon","Dire « c'est politique » ne suffit plus."],
+ ["lamotte","Même une loi qui interdit tout recours n'arrête pas le juge."],
+ ["rubin","Un îlot résiste : la décision de recourir à l'article 16."],
+ ["brasseur","Autre limite : le refus du préfet de déférer ne s'attaque pas."],
+ ["hardouin","L'armée et la prison s'ouvrent au juge."],
+ ["duvigneres","Les circulaires aussi, si elles sont impératives."],
+ ["gisti","Puis tout document qui a des effets notables."]]},
+{id:"constitution-traite-loi",n:"La Constitution, le traité et la loi",r:"Où placer l'Europe dans la pyramide ?",e:[
+ ["nicolo","Le traité passe devant la loi, même plus récente."],
+ ["sarran","Mais pas devant la Constitution."],
+ ["arcelor","Pour éviter le conflit, on cherche un principe équivalent des deux côtés."],
+ ["perreux","La directive non transposée devient une arme pour le justiciable."],
+ ["fransson","La Charte des droits fondamentaux suit le droit de l'Union partout où il va."],
+ ["fdn","En cas de tension, le Conseil d'État garde un filet de sécurité constitutionnel."]]},
+{id:"defaire",n:"Annuler ou changer sans tout casser",r:"La légalité compte, la stabilité aussi.",e:[
+ ["alitalia","Un règlement illégal doit disparaître si on le demande."],
+ ["ternon","Une décision favorable illégale ne se retire que pendant quatre mois."],
+ ["ac","L'annulation peut ne jouer que pour l'avenir."],
+ ["kpmg","La sécurité juridique devient un principe : il faut prévoir des transitions."],
+ ["danthony","Un petit vice de procédure ne fait plus tout tomber."],
+ ["czabaj","On ne peut plus attaquer une décision indéfiniment."]]},
+{id:"principes",n:"Les principes que le juge découvre",r:"Sans texte, le juge dégage des règles qui s'imposent à l'administration.",e:[
+ ["trompier","Se défendre avant d'être sanctionné."],
+ ["lamotte","Pouvoir toujours saisir le juge."],
+ ["concerts","Être traité comme les autres usagers."],
+ ["kpmg","Ne pas voir la règle changer brutalement."]]},
+{id:"service-public",n:"Le service public : continuer, s'adapter, traiter pareil",r:"Les lois de Rolland en arrêts, puis la question : qui gère, et par quel contrat ?",e:[
+ ["tramways","S'adapter : l'administration modifie le contrat."],
+ ["gaz","Continuer, même quand les prix explosent, contre une indemnité."],
+ ["dehaene","Continuer, mais avec un droit de grève encadré."],
+ ["concerts","Traiter pareil : l'égalité devant le service."],
+ ["bertin","Confier le service lui-même suffit à rendre le contrat administratif."],
+ ["aprei","Une personne privée peut gérer le service, même sans prérogatives."],
+ ["tarn","Les tiers peuvent contester le contrat lui-même."]]},
+{id:"qui-police",n:"Qui fait la police ?",r:"Maire, préfet, Premier ministre, ministre : qui peut ajouter à qui ?",e:[
+ ["neris","Le maire peut durcir la règle du préfet, jamais l'adoucir."],
+ ["labonne","Au sommet, le chef de l'exécutif a un pouvoir propre."],
+ ["baud","Administrative ou judiciaire ? Le but de l'opération décide."],
+ ["lutetia","Police spéciale du cinéma et police du maire s'additionnent."],
+ ["sceaux","Mais en crise sanitaire, la police spéciale de l'État bloque presque tout."],
+ ["rio","Et si l'État ne fait pas respecter ses règles à sa police, le juge l'y oblige."]]},
+{id:"interdire",n:"Interdire au nom de l'ordre public",r:"Tout part de Benjamin, et on y revient toujours.",e:[
+ ["benjamin","Interdire n'est possible qu'en dernier recours."],
+ ["morsang","La dignité entre dans l'ordre public, sans circonstances locales."],
+ ["dieudonne","On combine les deux : proportionnalité et dignité."],
+ ["burkini","L'émotion ne remplace pas un risque avéré."],
+ ["palestine","Pas d'interdiction générale : chaque cas s'examine."]]},
+{id:"etat-paie",n:"Quand l'État paie",r:"De la faute de l'agent à la responsabilité sans faute.",e:[
+ ["pelletier","On sépare la faute de l'agent et celle du service."],
+ ["grecco","Même la police peut engager l'État."],
+ ["lemonnier","La victime peut tout demander à l'administration."],
+ ["couiteas","On paie même sans faute, pour l'égalité devant les charges publiques."],
+ ["fleurette","Même la loi peut obliger à indemniser."],
+ ["lecomte","Et les armes de la police, parce qu'elles sont dangereuses."],
+ ["laruelle","Ensuite, l'agent et l'administration règlent leurs comptes."],
+ ["papon","Deux fautes, deux payeurs : moitié-moitié."]]},
+{id:"controle",n:"Le juge resserre son contrôle",r:"Du simple regard sur les faits au contrôle entier.",e:[
+ ["gomel","Il vérifie que les faits justifient la décision."],
+ ["benjamin","Il vérifie que la mesure est proportionnée."],
+ ["vne","Il pèse les avantages et les inconvénients."],
+ ["dahan","Il contrôle entièrement les sanctions des agents."],
+ ["domenjoud","Et même les mesures de l'état d'urgence."]]},
+{id:"refere",n:"Le référé-liberté : un juge en 48 heures",r:"Né en 2001, il est devenu l'arme des libertés en temps de crise.",e:[
+ ["venelles","Le mode d'emploi : urgence, atteinte grave, liberté fondamentale."],
+ ["dieudonne","Il peut aussi rétablir une interdiction, en quelques heures."],
+ ["lambert-ce","Face à une décision irréversible, il devient un juge complet."],
+ ["domenjoud","Sous l'état d'urgence, l'urgence est présumée."],
+ ["burkini","Il suspend l'arrêté d'un maire en plein été."],
+ ["sceaux","Puis celui d'un autre maire, en plein confinement."],
+ ["quadrature","Il cloue les drones au sol."]]},
+{id:"prefet",n:"Le préfet et les élus locaux",r:"Libre administration, mais sous l'œil de l'État.",e:[
+ ["neris","Maire et préfet se partagent déjà la police."],
+ ["defferre","La tutelle disparaît, le contrôle reste."],
+ ["brasseur","Ce contrôle est un pouvoir du préfet, pas un devoir."],
+ ["venelles","La libre administration devient une liberté fondamentale."]]},
+{id:"agent",n:"L'agent public : obéir, se taire, se défendre",r:"Des devoirs forts, et un juge qui protège de plus en plus.",e:[
+ ["jamart","Le chef de service organise son service."],
+ ["langneur","On obéit, sauf à l'ordre manifestement illégal et grave."],
+ ["dehaene","On peut faire grève, dans certaines limites."],
+ ["teissier","Plus on est haut placé, plus on se tait."],
+ ["barel","Mais on n'écarte personne pour ses opinions."],
+ ["marteaux","Et dans le service, on reste neutre."],
+ ["dahan","La sanction doit être proportionnée."]]},
+{id:"bloc",n:"La construction du bloc de constitutionnalité",r:"Pierre par pierre, les textes entrent dans la Constitution.",e:[
+ ["association","Le Préambule entre, et avec lui les PFRLR."],
+ ["taxation","La Déclaration de 1789 est appliquée pour la première fois."],
+ ["enseignement","Nouveaux PFRLR : l'enseignement et la conscience."],
+ ["audiovisuelle","L'ordre public devient un objectif à concilier avec les libertés."],
+ ["bioethique","La dignité est tirée du Préambule de 1946."],
+ ["annecy","La Charte de l'environnement s'impose tout entière."],
+ ["fraternite","Le dernier mot de la devise devient un principe."]]},
+{id:"garde-a-vue",n:"La garde à vue sous surveillance",r:"La France est poussée à réformer par deux juges à la fois.",e:[
+ ["selmouni","La Cour européenne condamne la France pour torture."],
+ ["gav","Le Conseil constitutionnel censure le régime de droit commun."],
+ ["brusco","La Cour européenne exige le silence et l'avocat dès le début."],
+ ["moulin","Elle ajoute : le procureur n'est pas un juge."],
+ ["danielle","Même logique à l'hôpital psychiatrique : il faut un juge."]]},
+{id:"identite",n:"Contrôler les personnes",r:"Contrôler, oui ; n'importe qui et sans raison, non.",e:[
+ ["fouille","Un pouvoir de fouille sans condition est censuré."],
+ ["controles93","Contrôler exige des circonstances particulières."],
+ ["facies16","Contrôler au faciès est une faute lourde."],
+ ["amnesty","Mais le juge n'impose pas une réforme d'ensemble."]]},
+{id:"surveiller",n:"Surveiller, mais avec des garanties",r:"Une même question à chaque nouvelle technique : où est le texte, où sont les garanties ?",e:[
+ ["kruslin","Écouter exige une loi précise."],
+ ["video95","Filmer la rue, oui, avec des garanties."],
+ ["marper","Ficher des innocents sans limite, non."],
+ ["loppsi","Et pas question de confier les écrans au privé."],
+ ["renseignement","Les techniques secrètes sont admises, sous triple contrôle."],
+ ["quadrature","Les drones sans texte sont interdits."],
+ ["fdn","Les données de connexion : seulement face à une menace grave."],
+ ["secuglobale","Les drones avec une loi trop large : censurés aussi."]]},
+{id:"crise",n:"Le droit en temps de crise",r:"Les pouvoirs s'étendent, le juge reste.",e:[
+ ["dol","La guerre élargit les pouvoirs de police."],
+ ["rubin","L'article 16 échappe au juge, en partie."],
+ ["domenjoud","L'état d'urgence peut viser large, sous contrôle entier."],
+ ["assignations","Au-delà de douze heures par jour, c'est une privation de liberté."],
+ ["sceaux","La crise sanitaire est l'affaire de l'État."]]},
+{id:"expression",n:"Parler, publier, manifester",r:"Jusqu'où va la liberté d'expression ?",e:[
+ ["handyside","Même les idées qui choquent sont protégées."],
+ ["presse","Le pluralisme des journaux devient un objectif constitutionnel."],
+ ["hadopi","Internet entre dans la liberté de communication."],
+ ["casseurs","Manifester, c'est s'exprimer à plusieurs."],
+ ["avia","On ne fait pas retirer des contenus sans juge et dans la précipitation."],
+ ["soulevements","Dissoudre une association doit rester proportionné."]]},
+{id:"laicite",n:"La laïcité en pratique",r:"Neutralité pour l'État et ses agents, liberté pour les autres.",e:[
+ ["enseignement","L'école privée et la conscience sont protégées."],
+ ["marteaux","L'agent public est neutre, pas l'usager."],
+ ["sas","Le visage découvert, au nom du « vivre ensemble »."],
+ ["burkini","Sur la plage, la liberté reste la règle."],
+ ["creches","La crèche : ça dépend du lieu et du sens."]]},
+{id:"dignite",n:"La dignité de la personne",r:"D'un principe abstrait à la cellule de prison et à la chambre d'hôpital.",e:[
+ ["bioethique","La dignité devient constitutionnelle."],
+ ["morsang","Elle entre dans l'ordre public."],
+ ["mccann","On ne tue que si c'est absolument nécessaire."],
+ ["selmouni","On ne torture pas, et l'État doit s'expliquer."],
+ ["lambert-ce","On peut arrêter un traitement déraisonnable."],
+ ["lambert-cedh","La Cour européenne l'admet."],
+ ["jmb","On ne détient pas dans des conditions indignes."]]},
+];
+
+export const FILS_OF = (() => {
+  const m = {};
+  for (const f of FILS) for (const [id] of f.e) (m[id] ||= []).push(f);
+  return m;
+})();
